@@ -1,7 +1,7 @@
 import time
 import random
-from pimoroni_bus import SPIBus
-from picographics import PicoGraphics, DISPLAY_PICO_DISPLAY_2, PEN_RGB332
+from pimoroni_bus import SPIBus # type: ignore
+from picographics import PicoGraphics, DISPLAY_PICO_DISPLAY_2, PEN_RGB332 # type: ignore
 from machine import Pin, ADC, Timer
 
 # ==========================
@@ -161,7 +161,7 @@ def game_tick(timer):
 # ==========================
 # CONFIGURA TIMER
 # ==========================
-tick_timer = Timer()
+tick_timer = Timer() # type: ignore
 tick_timer.init(freq=5, mode=Timer.PERIODIC, callback=game_tick)
 
 # ==========================
